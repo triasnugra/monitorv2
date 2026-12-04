@@ -1,0 +1,77 @@
+{
+  "status": "OK",
+  "diagnostics": {
+    "httpStatus": 200,
+    "jsErrors": [],
+    "failedRequests": [],
+    "errors": [],
+    "warnings": [],
+    "stable": true,
+    "durationMs": 5890,
+    "meta": {
+      "live": {
+        "cards": 3,
+        "passed": 3,
+        "rejected": 0,
+        "summary": "Selesai: 3 koin punya setup · 37 koin dipindai, 3 dilewati (riwayat kurang dari 120 hari)."
+      },
+      "summaryCount": null,
+      "totalCards": 3
+    },
+    "journal": {
+      "jsonRows": 0,
+      "domRows": 3,
+      "domOnly": 0,
+      "jsonOnly": 0,
+      "hasilOverridden": 0,
+      "jsonUrl": null,
+      "tableId": "jt",
+      "tableSeen": true,
+      "tables": 1
+    }
+  },
+  "items": [
+    {
+      "waktu": "2026-12-04 17:22 UTC",
+      "t": 1796404920000,
+      "aset": "XLM",
+      "arah": "SHORT",
+      "entry": 0.1197,
+      "sl": 0.127836,
+      "tp": 0.103428,
+      "hasil": "menunggu",
+      "R": null,
+      "alasan": "breakdown ber-close, retest, searah tren",
+      "h": null,
+      "_src": "dom"
+    },
+    {
+      "waktu": "2026-12-04 17:22 UTC",
+      "t": 1796404920000,
+      "aset": "WBTC",
+      "arah": "SHORT",
+      "entry": 55877.39,
+      "sl": 61810.1,
+      "tp": 44011.96,
+      "hasil": "menunggu",
+      "R": null,
+      "alasan": "Wolf: breakout trendline gagal, searah tren",
+      "h": null,
+      "_src": "dom"
+    },
+    {
+      "waktu": "2026-12-04 17:22 UTC",
+      "t": 1796404920000,
+      "aset": "XRP",
+      "arah": "SHORT",
+      "entry": 0.86,
+      "sl": 0.969021,
+      "tp": 0.641958,
+      "hasil": "menunggu",
+      "R": null,
+      "alasan": "breakdown ber-close, retest, searah tren",
+      "h": null,
+      "_src": "dom"
+    }
+  ]
+}
