@@ -1,22 +1,19 @@
 {
-  "status": "NEEDS_SELECTOR_VERIFICATION",
+  "status": "OK_NO_SETUPS",
   "diagnostics": {
     "httpStatus": 200,
     "jsErrors": [],
     "failedRequests": [],
     "errors": [],
-    "warnings": [
-      "Tombol scan tidak ditemukan/tidak bisa diklik; mengandalkan pemindaian saat load.",
-      "Tabel jurnal tidak ditemukan dan tidak ada JSON jurnal tertangkap. Jalankan Discover."
-    ],
+    "warnings": [],
     "stable": true,
-    "durationMs": 44305,
+    "durationMs": 5674,
     "meta": {
       "live": {
         "cards": 0,
         "passed": 0,
         "rejected": 0,
-        "summary": null
+        "summary": "Selesai: 0 koin punya setup · 38 koin dipindai, 2 dilewati (riwayat kurang dari 120 hari)."
       },
       "summaryCount": null,
       "totalCards": 0
@@ -28,9 +25,9 @@
       "jsonOnly": 0,
       "hasilOverridden": 0,
       "jsonUrl": null,
-      "tableId": null,
-      "tableSeen": false,
-      "tables": 0
+      "tableId": "jt",
+      "tableSeen": true,
+      "tables": 1
     }
   },
   "items": []
