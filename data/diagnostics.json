@@ -1,56 +1,6 @@
 {
   "runs": [
     {
-      "runAtUtc": "2026-10-17T01:27:08.952Z",
-      "engines": {
-        "crypto": {
-          "status": "OK",
-          "cards": 23,
-          "parsed": 23,
-          "added": 16,
-          "errors": [],
-          "warnings": [],
-          "emptyKind": null,
-          "httpStatus": 200,
-          "durationMs": 10041,
-          "forward": null,
-          "trackingStarted": false
-        },
-        "tn": {
-          "status": "OK",
-          "cards": 81,
-          "parsed": 81,
-          "added": 0,
-          "errors": [],
-          "warnings": [],
-          "emptyKind": null,
-          "httpStatus": 200,
-          "durationMs": 168,
-          "forward": {
-            "ready": false,
-            "locked": true,
-            "counts": {
-              "tercatat_sesuai_protokol": 49,
-              "selesai": 24,
-              "menunggu": 25,
-              "terisi": 24,
-              "minggu_berbeda": 0,
-              "diabaikan_mesin_lain": 0,
-              "dilewati_dedupe": 17
-            },
-            "dibuat": "2026-10-17T00:04:01.045Z"
-          },
-          "trackingStarted": false
-        }
-      },
-      "evaluation": {
-        "checked": 74,
-        "changed": 0,
-        "errors": []
-      },
-      "fatal": null
-    },
-    {
       "runAtUtc": "2026-10-17T06:03:02.737Z",
       "engines": {
         "crypto": {
@@ -39328,6 +39278,294 @@
       "evaluation": {
         "checked": 181,
         "changed": 44,
+        "errors": []
+      },
+      "fatal": null
+    },
+    {
+      "runAtUtc": "2026-12-17T16:07:47.633Z",
+      "engines": {
+        "crypto": {
+          "status": "OK",
+          "cards": 33,
+          "parsed": 1412,
+          "added": 8,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 9120,
+          "forward": null,
+          "trackingStarted": false,
+          "journal": {
+            "jsonRows": 1412,
+            "domRows": 33
+          },
+          "live": null,
+          "setup": {
+            "count": 33,
+            "stale": false,
+            "rejected": null
+          }
+        },
+        "tn": {
+          "status": "OK",
+          "cards": 1363,
+          "parsed": 1363,
+          "added": 0,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 206,
+          "forward": {
+            "ready": false,
+            "locked": true,
+            "counts": {
+              "tercatat_sesuai_protokol": 504,
+              "selesai": 467,
+              "menunggu": 37,
+              "terisi": 282,
+              "minggu_berbeda": 10,
+              "diabaikan_mesin_lain": 0,
+              "dilewati_dedupe": 844
+            },
+            "dibuat": "2026-12-17T15:56:08.066Z"
+          },
+          "trackingStarted": false,
+          "journal": null,
+          "live": {
+            "cards": 28,
+            "passed": 28,
+            "rejected": 0
+          },
+          "setup": {
+            "count": 28,
+            "stale": false,
+            "rejected": 0
+          }
+        },
+        "tnv2": {
+          "status": "OK",
+          "cards": 1296,
+          "parsed": 46,
+          "added": 0,
+          "errors": [],
+          "warnings": [
+            "JOURNAL_COUNT_DIFF: JSON 1296 baris, tabel 1250 baris (tabel bisa membatasi tampilan)."
+          ],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 9503,
+          "forward": null,
+          "trackingStarted": false,
+          "journal": {
+            "jsonRows": 1296,
+            "domRows": 1250,
+            "domOnly": 0,
+            "jsonOnly": 0,
+            "hasilOverridden": 0,
+            "jsonUrl": "https://triasnugra.github.io/tnv2/data/journal.json",
+            "tableId": "jt",
+            "tableSeen": true,
+            "tables": 1
+          },
+          "live": {
+            "cards": 28,
+            "passed": 1,
+            "rejected": 27,
+            "summary": "Selesai: 28 setup, 37 koin dipantau."
+          },
+          "lineage": {
+            "own": 46,
+            "inherited": 1250,
+            "unverified": 0,
+            "ownEngineIds": [
+              "cdaa11430a4b55e8"
+            ]
+          },
+          "setup": {
+            "count": 1,
+            "stale": false,
+            "rejected": 27
+          }
+        },
+        "tnv2c2": {
+          "status": "OK",
+          "cards": 343,
+          "parsed": 38,
+          "added": 0,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 9217,
+          "forward": null,
+          "trackingStarted": false,
+          "journal": {
+            "jsonRows": 343,
+            "domRows": 343,
+            "domOnly": 0,
+            "jsonOnly": 0,
+            "hasilOverridden": 0,
+            "jsonUrl": "https://triasnugra.github.io/tnv2c2/data/journal.json",
+            "tableId": "jt",
+            "tableSeen": true,
+            "tables": 1
+          },
+          "live": {
+            "cards": 2,
+            "passed": 2,
+            "rejected": 0,
+            "summary": "Selesai: 2 setup lolos, 37 koin dipantau, 3 koin dilewati karena data tidak valid."
+          },
+          "lineage": {
+            "own": 38,
+            "inherited": 305,
+            "unverified": 0,
+            "ownEngineIds": [
+              "c7f151a420fb0701"
+            ]
+          },
+          "setup": {
+            "count": 2,
+            "stale": false,
+            "rejected": 0
+          }
+        },
+        "dseek": {
+          "status": "OK",
+          "cards": 38,
+          "parsed": 38,
+          "added": 0,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 8232,
+          "forward": null,
+          "trackingStarted": false,
+          "journal": {
+            "jsonRows": 38,
+            "domRows": 38,
+            "domOnly": 0,
+            "jsonOnly": 0,
+            "hasilOverridden": 0,
+            "jsonUrl": "https://triasnugra.github.io/dseek/data/journal.json",
+            "tableId": "jt",
+            "tableSeen": true,
+            "tables": 1
+          },
+          "live": {
+            "cards": 3,
+            "passed": 3,
+            "rejected": 0,
+            "summary": "Selesai: 3 setup, 37 koin dipantau."
+          },
+          "lineage": {
+            "own": 38,
+            "inherited": 0,
+            "unverified": 0,
+            "ownEngineIds": [
+              "1eea4198621d8ad0"
+            ]
+          },
+          "setup": {
+            "count": 3,
+            "stale": false,
+            "rejected": 0
+          }
+        },
+        "grox": {
+          "status": "OK",
+          "cards": 1,
+          "parsed": 0,
+          "added": 0,
+          "errors": [],
+          "warnings": [
+            "JOURNAL_LINEAGE_UNVERIFIED: 1 baris hanya dari tabel (tanpa field engine) tidak dicatat karena asalnya tidak bisa dipastikan."
+          ],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 5922,
+          "forward": null,
+          "trackingStarted": false,
+          "journal": {
+            "jsonRows": 0,
+            "domRows": 1,
+            "domOnly": 0,
+            "jsonOnly": 0,
+            "hasilOverridden": 0,
+            "jsonUrl": null,
+            "tableId": "jt",
+            "tableSeen": true,
+            "tables": 1
+          },
+          "live": {
+            "cards": 1,
+            "passed": 1,
+            "rejected": 0,
+            "summary": "Selesai: 1 koin punya setup · 37 koin dipindai, 3 dilewati (riwayat kurang dari 120 hari)."
+          },
+          "lineage": {
+            "own": 0,
+            "inherited": 0,
+            "unverified": 1,
+            "ownEngineIds": []
+          },
+          "setup": {
+            "count": 1,
+            "stale": false,
+            "rejected": 0
+          }
+        },
+        "chatgpt": {
+          "status": "OK",
+          "cards": 1087,
+          "parsed": 782,
+          "added": 0,
+          "errors": [],
+          "warnings": [],
+          "emptyKind": null,
+          "httpStatus": 200,
+          "durationMs": 9014,
+          "forward": null,
+          "trackingStarted": false,
+          "journal": {
+            "jsonRows": 1087,
+            "domRows": 1087,
+            "domOnly": 0,
+            "jsonOnly": 0,
+            "hasilOverridden": 0,
+            "jsonUrl": "https://triasnugra.github.io/chatgpt/data/journal.json",
+            "tableId": "jt",
+            "tableSeen": true,
+            "tables": 1
+          },
+          "live": {
+            "cards": 19,
+            "passed": 19,
+            "rejected": 0,
+            "summary": "Selesai: 19 setup, 37 koin dipantau."
+          },
+          "lineage": {
+            "own": 782,
+            "inherited": 305,
+            "unverified": 0,
+            "ownEngineIds": [
+              "dcfc14e83216c90f"
+            ]
+          },
+          "setup": {
+            "count": 19,
+            "stale": false,
+            "rejected": 0
+          }
+        }
+      },
+      "evaluation": {
+        "checked": 153,
+        "changed": 21,
         "errors": []
       },
       "fatal": null
