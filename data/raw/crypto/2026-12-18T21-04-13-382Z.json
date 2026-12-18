@@ -1,0 +1,1109 @@
+{
+  "status": "OK",
+  "diagnostics": {
+    "httpStatus": 200,
+    "jsErrors": [],
+    "failedRequests": [],
+    "errors": [],
+    "warnings": [],
+    "stable": true,
+    "cardCount": 33,
+    "durationMs": 9029,
+    "meta": {
+      "summaryText": "Selesai: 33 koin punya setup, 40 koin dipantau.",
+      "summaryCount": 33,
+      "confirmedEmpty": false
+    }
+  },
+  "items": [
+    {
+      "ticker": "TAO",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "143.4"
+        },
+        {
+          "label": "SL 7.3%",
+          "value": "132.9"
+        },
+        {
+          "label": "TP1",
+          "value": "236.4"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "18.9R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 163.0, jarak ke entry 12.0%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 0.956 TAO, nilai posisi $137",
+      "rawText": "TAOLong1D, swingJauh Entry limit143.4SL 7.3%132.9TP1236.4Rasio ke target akhir18.9R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 163.0, jarak ke entry 12.0%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 0.956 TAO, nilai posisi $137"
+    },
+    {
+      "ticker": "SOXLB",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, spot (SL lebar)",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "29.820"
+        },
+        {
+          "label": "SL 16.3%",
+          "value": "24.966"
+        },
+        {
+          "label": "TP1",
+          "value": "97.245"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "28.8R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 45.190, jarak ke entry 34.0%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 2.06 SOXLB, nilai posisi $61",
+      "rawText": "SOXLBLong1D, spot (SL lebar)Jauh Entry limit29.820SL 16.3%24.966TP197.245Rasio ke target akhir28.8R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 45.190, jarak ke entry 34.0%.Konfirmasi: Di sisi benar level, belum retest SL lebar: hanya untuk spot tanpa leverage. Melawan struktur turun BTCRisiko $10: qty 2.06 SOXLB, nilai posisi $61"
+    },
+    {
+      "ticker": "CRCLB",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, scalping",
+        "Aktif"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "45.740"
+        },
+        {
+          "label": "SL 2.3%",
+          "value": "46.774"
+        },
+        {
+          "label": "TP2",
+          "value": "39.300"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "6.2R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday High, lalu kembali masuk. Harga 45.660, jarak ke entry 0.2%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 9.67 CRCLB, nilai posisi $442",
+      "rawText": "CRCLBShort4H, scalpingAktif Entry limit45.740SL 2.3%46.774TP239.300Rasio ke target akhir6.2R Sweep Monday High, lalu kembali masuk. Harga 45.660, jarak ke entry 0.2%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 9.67 CRCLB, nilai posisi $442"
+    },
+    {
+      "ticker": "SOL",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, scalping",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "58.300"
+        },
+        {
+          "label": "SL 2.0%",
+          "value": "59.486"
+        },
+        {
+          "label": "TP2",
+          "value": "52.000"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "5.3R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday High, lalu kembali masuk. Harga 57.210, jarak ke entry 1.9%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 8.43 SOL, nilai posisi $492",
+      "rawText": "SOLShort4H, scalpingMenunggu retest Entry limit58.300SL 2.0%59.486TP252.000Rasio ke target akhir5.3R Sweep Monday High, lalu kembali masuk. Harga 57.210, jarak ke entry 1.9%.Konfirmasi: Retest tertahan di 4H Risiko $10: qty 8.43 SOL, nilai posisi $492"
+    },
+    {
+      "ticker": "INIT",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.262"
+        },
+        {
+          "label": "SL 7.3%",
+          "value": "0.282"
+        },
+        {
+          "label": "TP1",
+          "value": "0.163"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "9.5R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah. Harga 0.257, jarak ke entry 2.1%.",
+        "Konfirmasi: Tunggu close 4H di bawah level"
+      ],
+      "size": "Risiko $10: qty 519 INIT, nilai posisi $136",
+      "rawText": "INITShort4H, swingMenunggu retest Entry limit0.262SL 7.3%0.282TP10.163Rasio ke target akhir9.5R Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah. Harga 0.257, jarak ke entry 2.1%.Konfirmasi: Tunggu close 4H di bawah level Risiko $10: qty 519 INIT, nilai posisi $136"
+    },
+    {
+      "ticker": "PEPE",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, scalping",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.00000391"
+        },
+        {
+          "label": "SL 2.9%",
+          "value": "0.00000402"
+        },
+        {
+          "label": "TP1",
+          "value": "0.00000323"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "12.5R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah. Harga 0.00000382, jarak ke entry 2.4%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 89285714 PEPE, nilai posisi $349",
+      "rawText": "PEPEShort4H, scalpingMenunggu retest Entry limit0.00000391SL 2.9%0.00000402TP10.00000323Rasio ke target akhir12.5R Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah. Harga 0.00000382, jarak ke entry 2.4%.Konfirmasi: Retest tertahan di 4H Risiko $10: qty 89285714 PEPE, nilai posisi $349"
+    },
+    {
+      "ticker": "BNB",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "425.1"
+        },
+        {
+          "label": "SL 5.7%",
+          "value": "401.0"
+        },
+        {
+          "label": "TP1",
+          "value": "604.3"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "16.0R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 442.8, jarak ke entry 4.0%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 0.415 BNB, nilai posisi $176",
+      "rawText": "BNBLong1D, swingMenunggu retest Entry limit425.1SL 5.7%401.0TP1604.3Rasio ke target akhir16.0R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 442.8, jarak ke entry 4.0%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTCRisiko $10: qty 0.415 BNB, nilai posisi $176"
+    },
+    {
+      "ticker": "XRP",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.734"
+        },
+        {
+          "label": "SL 5.9%",
+          "value": "0.690"
+        },
+        {
+          "label": "TP1",
+          "value": "1.173"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "22.4R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.768, jarak ke entry 4.5%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 231 XRP, nilai posisi $170",
+      "rawText": "XRPLong1D, swingMenunggu retest Entry limit0.734SL 5.9%0.690TP11.173Rasio ke target akhir22.4R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.768, jarak ke entry 4.5%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTCRisiko $10: qty 231 XRP, nilai posisi $170"
+    },
+    {
+      "ticker": "BTC",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "43078.7"
+        },
+        {
+          "label": "SL 6.5%",
+          "value": "40262.0"
+        },
+        {
+          "label": "TP1",
+          "value": "64114.3"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "15.7R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 45573.9, jarak ke entry 5.5%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 0.00355 BTC, nilai posisi $153",
+      "rawText": "BTCLong1D, swingMenunggu retest Entry limit43078.7SL 6.5%40262.0TP164114.3Rasio ke target akhir15.7R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 45573.9, jarak ke entry 5.5%.Konfirmasi: Di sisi benar level, belum retest Risiko $10: qty 0.00355 BTC, nilai posisi $153"
+    },
+    {
+      "ticker": "DOGE",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.0441"
+        },
+        {
+          "label": "SL 6.7%",
+          "value": "0.0411"
+        },
+        {
+          "label": "TP1",
+          "value": "0.0737"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "20.8R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.0475, jarak ke entry 7.2%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 3363 DOGE, nilai posisi $148",
+      "rawText": "DOGELong1D, swingJauh Entry limit0.0441SL 6.7%0.0411TP10.0737Rasio ke target akhir20.8R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.0475, jarak ke entry 7.2%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTCRisiko $10: qty 3363 DOGE, nilai posisi $148"
+    },
+    {
+      "ticker": "MUB",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "737.9"
+        },
+        {
+          "label": "SL 2.9%",
+          "value": "716.7"
+        },
+        {
+          "label": "TP2",
+          "value": "847.4"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "5.1R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 804.6, jarak ke entry 8.3%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 0.470 MUB, nilai posisi $347",
+      "rawText": "MUBLong4H, scalpingJauh Entry limit737.9SL 2.9%716.7TP2847.4Rasio ke target akhir5.1R Sweep Monday Low, lalu reclaim. Harga 804.6, jarak ke entry 8.3%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 0.470 MUB, nilai posisi $347"
+    },
+    {
+      "ticker": "ADA",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.118"
+        },
+        {
+          "label": "SL 6.1%",
+          "value": "0.111"
+        },
+        {
+          "label": "TP1",
+          "value": "0.196"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "22.9R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.130, jarak ke entry 9.4%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 1389 ADA, nilai posisi $163",
+      "rawText": "ADALong1D, swingJauh Entry limit0.118SL 6.1%0.111TP10.196Rasio ke target akhir22.9R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.130, jarak ke entry 9.4%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 1389 ADA, nilai posisi $163"
+    },
+    {
+      "ticker": "SUI",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.527"
+        },
+        {
+          "label": "SL 6.5%",
+          "value": "0.493"
+        },
+        {
+          "label": "TP1",
+          "value": "0.896"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "22.3R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.585, jarak ke entry 9.8%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 290 SUI, nilai posisi $153",
+      "rawText": "SUILong1D, swingJauh Entry limit0.527SL 6.5%0.493TP10.896Rasio ke target akhir22.3R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.585, jarak ke entry 9.8%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 290 SUI, nilai posisi $153"
+    },
+    {
+      "ticker": "ETH",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "1329.8"
+        },
+        {
+          "label": "SL 6.9%",
+          "value": "1237.8"
+        },
+        {
+          "label": "TP1",
+          "value": "2025.3"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "16.1R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 1496.1, jarak ke entry 11.1%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 0.109 ETH, nilai posisi $145",
+      "rawText": "ETHLong1D, swingJauh Entry limit1329.8SL 6.9%1237.8TP12025.3Rasio ke target akhir16.1R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 1496.1, jarak ke entry 11.1%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTCRisiko $10: qty 0.109 ETH, nilai posisi $145"
+    },
+    {
+      "ticker": "WLD",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.187"
+        },
+        {
+          "label": "SL 8.6%",
+          "value": "0.171"
+        },
+        {
+          "label": "TP1",
+          "value": "0.395"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "26.9R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.235, jarak ke entry 20.5%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 621 WLD, nilai posisi $116",
+      "rawText": "WLDLong1D, swingJauh Entry limit0.187SL 8.6%0.171TP10.395Rasio ke target akhir26.9R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.235, jarak ke entry 20.5%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 621 WLD, nilai posisi $116"
+    },
+    {
+      "ticker": "LISTA",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.0782"
+        },
+        {
+          "label": "SL 7.6%",
+          "value": "0.0723"
+        },
+        {
+          "label": "TP1",
+          "value": "0.0876"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "5.1R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 0.115, jarak ke entry 32.1%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 1688 LISTA, nilai posisi $132",
+      "rawText": "LISTALong4H, swingJauh Entry limit0.0782SL 7.6%0.0723TP10.0876Rasio ke target akhir5.1R Sweep Monday Low, lalu reclaim. Harga 0.115, jarak ke entry 32.1%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 1688 LISTA, nilai posisi $132"
+    },
+    {
+      "ticker": "SOXSB",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "53.680"
+        },
+        {
+          "label": "SL 6.2%",
+          "value": "57.026"
+        },
+        {
+          "label": "TP1",
+          "value": "46.430"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "6.0R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday High, lalu kembali masuk. Harga 32.570, jarak ke entry 64.8%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 2.99 SOXSB, nilai posisi $160",
+      "rawText": "SOXSBShort4H, swingJauh Entry limit53.680SL 6.2%57.026TP146.430Rasio ke target akhir6.0R Sweep Monday High, lalu kembali masuk. Harga 32.570, jarak ke entry 64.8%.Konfirmasi: Di sisi benar level, belum retest Volume 24 jam rendah, risiko slipRisiko $10: qty 2.99 SOXSB, nilai posisi $160"
+    },
+    {
+      "ticker": "SNDKB",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "94.400"
+        },
+        {
+          "label": "SL 5.3%",
+          "value": "99.420"
+        },
+        {
+          "label": "TP2",
+          "value": "80.340"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "2.8R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday High, lalu kembali masuk. Harga 91.640, jarak ke entry 3.0%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 1.99 SNDKB, nilai posisi $188",
+      "rawText": "SNDKBShort4H, swingMenunggu retest Entry limit94.400SL 5.3%99.420TP280.340Rasio ke target akhir2.8R Sweep Monday High, lalu kembali masuk. Harga 91.640, jarak ke entry 3.0%.Konfirmasi: Retest tertahan di 4H Risiko $10: qty 1.99 SNDKB, nilai posisi $188"
+    },
+    {
+      "ticker": "TRUMP",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.721"
+        },
+        {
+          "label": "SL 3.2%",
+          "value": "0.698"
+        },
+        {
+          "label": "TP1",
+          "value": "0.868"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "17.0R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 0.762, jarak ke entry 5.4%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 438 TRUMP, nilai posisi $315",
+      "rawText": "TRUMPLong4H, scalpingMenunggu retest Entry limit0.721SL 3.2%0.698TP10.868Rasio ke target akhir17.0R Sweep Monday Low, lalu reclaim. Harga 0.762, jarak ke entry 5.4%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 438 TRUMP, nilai posisi $315"
+    },
+    {
+      "ticker": "LTC",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "38.990"
+        },
+        {
+          "label": "SL 2.2%",
+          "value": "38.150"
+        },
+        {
+          "label": "TP2",
+          "value": "45.680"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "8.0R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 41.960, jarak ke entry 7.1%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 11.9 LTC, nilai posisi $464",
+      "rawText": "LTCLong4H, scalpingJauh Entry limit38.990SL 2.2%38.150TP245.680Rasio ke target akhir8.0R Sweep Monday Low, lalu reclaim. Harga 41.960, jarak ke entry 7.1%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 11.9 LTC, nilai posisi $464"
+    },
+    {
+      "ticker": "ZEC",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "607.8"
+        },
+        {
+          "label": "SL 3.4%",
+          "value": "587.3"
+        },
+        {
+          "label": "TP1",
+          "value": "788.9"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "18.4R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 663.8, jarak ke entry 8.4%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 0.489 ZEC, nilai posisi $297",
+      "rawText": "ZECLong4H, scalpingJauh Entry limit607.8SL 3.4%587.3TP1788.9Rasio ke target akhir18.4R Sweep Monday Low, lalu reclaim. Harga 663.8, jarak ke entry 8.4%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTCRisiko $10: qty 0.489 ZEC, nilai posisi $297"
+    },
+    {
+      "ticker": "HYPE",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "60.210"
+        },
+        {
+          "label": "SL 2.6%",
+          "value": "58.651"
+        },
+        {
+          "label": "TP1",
+          "value": "63.425"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "7.7R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 65.800, jarak ke entry 8.5%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 6.41 HYPE, nilai posisi $386",
+      "rawText": "HYPELong4H, scalpingJauh Entry limit60.210SL 2.6%58.651TP163.425Rasio ke target akhir7.7R Sweep Monday Low, lalu reclaim. Harga 65.800, jarak ke entry 8.5%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTCRisiko $10: qty 6.41 HYPE, nilai posisi $386"
+    },
+    {
+      "ticker": "AVAX",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "5.474"
+        },
+        {
+          "label": "SL 1.8%",
+          "value": "5.376"
+        },
+        {
+          "label": "TP1",
+          "value": "5.857"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "12.7R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 6.001, jarak ke entry 8.8%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 102 AVAX, nilai posisi $559",
+      "rawText": "AVAXLong4H, scalpingJauh Entry limit5.474SL 1.8%5.376TP15.857Rasio ke target akhir12.7R Sweep Monday Low, lalu reclaim. Harga 6.001, jarak ke entry 8.8%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 102 AVAX, nilai posisi $559"
+    },
+    {
+      "ticker": "NVDAB",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "123.3"
+        },
+        {
+          "label": "SL 5.7%",
+          "value": "116.3"
+        },
+        {
+          "label": "TP1",
+          "value": "139.0"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "5.4R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 141.0, jarak ke entry 12.6%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 1.43 NVDAB, nilai posisi $176",
+      "rawText": "NVDABLong4H, swingJauh Entry limit123.3SL 5.7%116.3TP1139.0Rasio ke target akhir5.4R Sweep Monday Low, lalu reclaim. Harga 141.0, jarak ke entry 12.6%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTCRisiko $10: qty 1.43 NVDAB, nilai posisi $176"
+    },
+    {
+      "ticker": "UNI",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "3.721"
+        },
+        {
+          "label": "SL 2.4%",
+          "value": "3.632"
+        },
+        {
+          "label": "TP1",
+          "value": "4.199"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "14.6R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 4.263, jarak ke entry 12.7%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 112 UNI, nilai posisi $417",
+      "rawText": "UNILong4H, scalpingJauh Entry limit3.721SL 2.4%3.632TP14.199Rasio ke target akhir14.6R Sweep Monday Low, lalu reclaim. Harga 4.263, jarak ke entry 12.7%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 112 UNI, nilai posisi $417"
+    },
+    {
+      "ticker": "FLOKI",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.0000135"
+        },
+        {
+          "label": "SL 5.7%",
+          "value": "0.0000127"
+        },
+        {
+          "label": "TP1",
+          "value": "0.0000145"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "4.2R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 0.0000155, jarak ke entry 12.9%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 12934220 FLOKI, nilai posisi $174",
+      "rawText": "FLOKILong4H, swingJauh Entry limit0.0000135SL 5.7%0.0000127TP10.0000145Rasio ke target akhir4.2R Sweep Monday Low, lalu reclaim. Harga 0.0000155, jarak ke entry 12.9%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 12934220 FLOKI, nilai posisi $174"
+    },
+    {
+      "ticker": "PUMP",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.00228"
+        },
+        {
+          "label": "SL 3.6%",
+          "value": "0.00219"
+        },
+        {
+          "label": "TP1",
+          "value": "0.00249"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "9.0R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 0.00274, jarak ke entry 16.9%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 122511 PUMP, nilai posisi $279",
+      "rawText": "PUMPLong4H, scalpingJauh Entry limit0.00228SL 3.6%0.00219TP10.00249Rasio ke target akhir9.0R Sweep Monday Low, lalu reclaim. Harga 0.00274, jarak ke entry 16.9%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 122511 PUMP, nilai posisi $279"
+    },
+    {
+      "ticker": "ENA",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.0974"
+        },
+        {
+          "label": "SL 3.9%",
+          "value": "0.0936"
+        },
+        {
+          "label": "TP2",
+          "value": "0.119"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "5.8R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 0.118, jarak ke entry 17.7%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 2624 ENA, nilai posisi $256",
+      "rawText": "ENALong4H, scalpingJauh Entry limit0.0974SL 3.9%0.0936TP20.119Rasio ke target akhir5.8R Sweep Monday Low, lalu reclaim. Harga 0.118, jarak ke entry 17.7%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTCRisiko $10: qty 2624 ENA, nilai posisi $256"
+    },
+    {
+      "ticker": "MMT",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.105"
+        },
+        {
+          "label": "SL 7.6%",
+          "value": "0.0968"
+        },
+        {
+          "label": "TP1",
+          "value": "0.130"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "8.3R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 0.158, jarak ke entry 33.6%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 1264 MMT, nilai posisi $132",
+      "rawText": "MMTLong4H, swingJauh Entry limit0.105SL 7.6%0.0968TP10.130Rasio ke target akhir8.3R Sweep Monday Low, lalu reclaim. Harga 0.158, jarak ke entry 33.6%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTCRisiko $10: qty 1264 MMT, nilai posisi $132"
+    },
+    {
+      "ticker": "MSTRB",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "57.550"
+        },
+        {
+          "label": "SL 11.0%",
+          "value": "51.245"
+        },
+        {
+          "label": "TP1",
+          "value": "69.845"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "4.8R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 59.160, jarak ke entry 2.7%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 1.59 MSTRB, nilai posisi $91",
+      "rawText": "MSTRBLong4H, swingMenunggu retest Entry limit57.550SL 11.0%51.245TP169.845Rasio ke target akhir4.8R Sweep Monday Low, lalu reclaim. Harga 59.160, jarak ke entry 2.7%.Konfirmasi: Retest tertahan di 4H Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 1.59 MSTRB, nilai posisi $91"
+    },
+    {
+      "ticker": "NEAR",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "2.256"
+        },
+        {
+          "label": "SL 6.8%",
+          "value": "2.103"
+        },
+        {
+          "label": "TP1",
+          "value": "2.839"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "8.5R"
+        }
+      ],
+      "notes": [
+        "Sweep Monday Low, lalu reclaim. Harga 2.335, jarak ke entry 3.4%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 65.3 NEAR, nilai posisi $147",
+      "rawText": "NEARLong4H, swingMenunggu retest Entry limit2.256SL 6.8%2.103TP12.839Rasio ke target akhir8.5R Sweep Monday Low, lalu reclaim. Harga 2.335, jarak ke entry 3.4%.Konfirmasi: Retest tertahan di 4H Melawan struktur turun BTCRisiko $10: qty 65.3 NEAR, nilai posisi $147"
+    },
+    {
+      "ticker": "LINK",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "6.858"
+        },
+        {
+          "label": "SL 6.4%",
+          "value": "6.418"
+        },
+        {
+          "label": "TP1",
+          "value": "11.317"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "20.3R"
+        }
+      ],
+      "notes": [
+        "Sweep di bawah range, lalu reclaim. Harga 7.694, jarak ke entry 10.9%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 22.7 LINK, nilai posisi $156",
+      "rawText": "LINKLong1D, swingJauh Entry limit6.858SL 6.4%6.418TP111.317Rasio ke target akhir20.3R Sweep di bawah range, lalu reclaim. Harga 7.694, jarak ke entry 10.9%.Konfirmasi: Di sisi benar level, belum retest Melawan struktur turun BTC. Volume 24 jam rendah, risiko slipRisiko $10: qty 22.7 LINK, nilai posisi $156"
+    },
+    {
+      "ticker": "EDEN",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.0634"
+        },
+        {
+          "label": "SL 11.3%",
+          "value": "0.0562"
+        },
+        {
+          "label": "TP1",
+          "value": "0.128"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "22.7R"
+        }
+      ],
+      "notes": [
+        "Wolf bullish: breakdown trendline gagal. Harga 0.0794, jarak ke entry 20.2%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 1401 EDEN, nilai posisi $89",
+      "rawText": "EDENLong4H, swingJauh Entry limit0.0634SL 11.3%0.0562TP10.128Rasio ke target akhir22.7R Wolf bullish: breakdown trendline gagal. Harga 0.0794, jarak ke entry 20.2%.Konfirmasi: Retest tertahan di 4H Melawan struktur turun BTCRisiko $10: qty 1401 EDEN, nilai posisi $89"
+    }
+  ]
+}

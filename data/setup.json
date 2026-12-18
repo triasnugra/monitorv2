@@ -1,8 +1,8 @@
 {
-  "updatedUtc": "2026-12-18T16:50:59.360Z",
+  "updatedUtc": "2026-12-18T21:04:13.382Z",
   "engines": {
     "crypto": {
-      "scanUtc": "2026-12-18T16:50:59.360Z",
+      "scanUtc": "2026-12-18T21:04:13.382Z",
       "scanStatus": "OK",
       "rejected": null,
       "errors": [],
@@ -26,15 +26,15 @@
           "timeframe": "1D",
           "cardStatus": "Jauh",
           "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 1635,
+          "price": 1630,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 7.3,
           "tpLabel": "TP1",
           "journalId": "crypto-fee8bbebf551",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "crypto-live-3ad4102c44fe",
@@ -55,18 +55,47 @@
           "timeframe": "1D",
           "cardStatus": "Jauh",
           "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 43990,
+          "price": 45190,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 16.3,
           "tpLabel": "TP1",
           "journalId": "crypto-10fb58e91cb7",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
-          "liveId": "crypto-live-8653f7cb9f83",
+          "liveId": "crypto-live-8830801ef861",
+          "engine": "crypto",
+          "ticker": "CRCLB",
+          "symbol": "CRCLBUSDT",
+          "direction": "SHORT",
+          "entryType": "limit",
+          "entryPrice": 45.74,
+          "entryRange": null,
+          "takeProfit": [
+            39.3
+          ],
+          "stopLoss": 46.774,
+          "riskReward": 6.23,
+          "riskAmountUsd": 10,
+          "quantity": 9.67,
+          "timeframe": "4H",
+          "cardStatus": "Aktif",
+          "reason": "Sweep Monday High, lalu kembali masuk",
+          "price": 45660,
+          "distToEntryPct": null,
+          "confirmation": "Retest tertahan di 4H",
+          "slDistancePct": 2.3,
+          "tpLabel": "TP2",
+          "journalId": "crypto-f2bc097e28cf",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
+        },
+        {
+          "liveId": "crypto-live-747f66f79577",
           "engine": "crypto",
           "ticker": "SOL",
           "symbol": "SOLUSDT",
@@ -77,21 +106,50 @@
           "takeProfit": [
             52
           ],
-          "stopLoss": 59.432,
-          "riskReward": 5.57,
+          "stopLoss": 59.486,
+          "riskReward": 5.31,
           "riskAmountUsd": 10,
-          "quantity": 8.83,
+          "quantity": 8.43,
           "timeframe": "4H",
           "cardStatus": "Menunggu retest",
           "reason": "Sweep Monday High, lalu kembali masuk",
-          "price": 57100,
+          "price": 57210,
           "distToEntryPct": null,
           "confirmation": "Retest tertahan di 4H",
-          "slDistancePct": 1.9,
+          "slDistancePct": 2,
           "tpLabel": "TP2",
           "journalId": "crypto-5ac396e9dbc8",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
+        },
+        {
+          "liveId": "crypto-live-d85b86278211",
+          "engine": "crypto",
+          "ticker": "INIT",
+          "symbol": "INITUSDT",
+          "direction": "SHORT",
+          "entryType": "limit",
+          "entryPrice": 0.262,
+          "entryRange": null,
+          "takeProfit": [
+            0.163
+          ],
+          "stopLoss": 0.282,
+          "riskReward": 4.95,
+          "riskAmountUsd": 10,
+          "quantity": 519,
+          "timeframe": "4H",
+          "cardStatus": "Menunggu retest",
+          "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
+          "price": 257,
+          "distToEntryPct": null,
+          "confirmation": "Tunggu close 4H di bawah level",
+          "slDistancePct": 7.3,
+          "tpLabel": "TP1",
+          "journalId": "crypto-7ed6b3abe13e",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         },
         {
@@ -109,7 +167,7 @@
           "stopLoss": 0.00000402,
           "riskReward": 6.18,
           "riskAmountUsd": 10,
-          "quantity": 87500000,
+          "quantity": 89285714,
           "timeframe": "4H",
           "cardStatus": "Menunggu retest",
           "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
@@ -120,8 +178,8 @@
           "tpLabel": "TP1",
           "journalId": "crypto-af80299a8562",
           "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 2
         },
         {
           "liveId": "crypto-live-23fd4f35d507",
@@ -142,15 +200,15 @@
           "timeframe": "1D",
           "cardStatus": "Menunggu retest",
           "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 4433,
+          "price": 4428,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 5.7,
           "tpLabel": "TP1",
           "journalId": "crypto-e659a9011c55",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "crypto-live-70527c8aac40",
@@ -171,15 +229,15 @@
           "timeframe": "1D",
           "cardStatus": "Menunggu retest",
           "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 769,
+          "price": 768,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 5.9,
           "tpLabel": "TP1",
           "journalId": "crypto-0d1cb8e7eaed",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "crypto-live-4207645dcd15",
@@ -200,44 +258,15 @@
           "timeframe": "1D",
           "cardStatus": "Menunggu retest",
           "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 456952,
+          "price": 455739,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 6.5,
           "tpLabel": "TP1",
           "journalId": "crypto-00a61a472d8a",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
-        },
-        {
-          "liveId": "crypto-live-1a7ad08f3ec3",
-          "engine": "crypto",
-          "ticker": "MUB",
-          "symbol": "MUBUSDT",
-          "direction": "LONG",
-          "entryType": "limit",
-          "entryPrice": 737.9,
-          "entryRange": null,
-          "takeProfit": [
-            834.9
-          ],
-          "stopLoss": 718.3,
-          "riskReward": 4.95,
-          "riskAmountUsd": 10,
-          "quantity": 0.509,
-          "timeframe": "4H",
-          "cardStatus": "Jauh",
-          "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 7885,
-          "distToEntryPct": null,
-          "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 2.7,
-          "tpLabel": "TP2",
-          "journalId": "crypto-08afe3bf6adf",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "crypto-live-23e903a4fb2b",
@@ -258,44 +287,44 @@
           "timeframe": "1D",
           "cardStatus": "Jauh",
           "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 472,
+          "price": 475,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 6.7,
           "tpLabel": "TP1",
           "journalId": "crypto-51b1db056d8b",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
-          "liveId": "crypto-live-072a21530c66",
+          "liveId": "crypto-live-d28743951cd2",
           "engine": "crypto",
-          "ticker": "SUI",
-          "symbol": "SUIUSDT",
+          "ticker": "MUB",
+          "symbol": "MUBUSDT",
           "direction": "LONG",
           "entryType": "limit",
-          "entryPrice": 0.527,
+          "entryPrice": 737.9,
           "entryRange": null,
           "takeProfit": [
-            0.896
+            847.4
           ],
-          "stopLoss": 0.493,
-          "riskReward": 10.85,
+          "stopLoss": 716.7,
+          "riskReward": 5.17,
           "riskAmountUsd": 10,
-          "quantity": 290,
-          "timeframe": "1D",
+          "quantity": 0.47,
+          "timeframe": "4H",
           "cardStatus": "Jauh",
-          "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 581,
+          "reason": "Sweep Monday Low, lalu reclaim",
+          "price": 8046,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 6.5,
-          "tpLabel": "TP1",
-          "journalId": "crypto-b9a64bcec0ce",
-          "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "slDistancePct": 2.9,
+          "tpLabel": "TP2",
+          "journalId": "crypto-08afe3bf6adf",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
         },
         {
           "liveId": "crypto-live-48abaf2cf3f9",
@@ -323,8 +352,37 @@
           "tpLabel": "TP1",
           "journalId": "crypto-8c1fdea7b377",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
+        },
+        {
+          "liveId": "crypto-live-072a21530c66",
+          "engine": "crypto",
+          "ticker": "SUI",
+          "symbol": "SUIUSDT",
+          "direction": "LONG",
+          "entryType": "limit",
+          "entryPrice": 0.527,
+          "entryRange": null,
+          "takeProfit": [
+            0.896
+          ],
+          "stopLoss": 0.493,
+          "riskReward": 10.85,
+          "riskAmountUsd": 10,
+          "quantity": 290,
+          "timeframe": "1D",
+          "cardStatus": "Jauh",
+          "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
+          "price": 585,
+          "distToEntryPct": null,
+          "confirmation": "Di sisi benar level, belum retest",
+          "slDistancePct": 6.5,
+          "tpLabel": "TP1",
+          "journalId": "crypto-b9a64bcec0ce",
+          "firstSeenUtc": "2026-12-18T05:04:15.453Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "crypto-live-863ffc8c98a1",
@@ -345,44 +403,15 @@
           "timeframe": "1D",
           "cardStatus": "Jauh",
           "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 15060,
+          "price": 14961,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 6.9,
           "tpLabel": "TP1",
           "journalId": "crypto-9c99a8e11c39",
           "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
-        },
-        {
-          "liveId": "crypto-live-acfad83fa36f",
-          "engine": "crypto",
-          "ticker": "FIL",
-          "symbol": "FILUSDT",
-          "direction": "LONG",
-          "entryType": "limit",
-          "entryPrice": 0.376,
-          "entryRange": null,
-          "takeProfit": [
-            0.818
-          ],
-          "stopLoss": 0.344,
-          "riskReward": 13.81,
-          "riskAmountUsd": 10,
-          "quantity": 312,
-          "timeframe": "1D",
-          "cardStatus": "Jauh",
-          "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 434,
-          "distToEntryPct": null,
-          "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 8.5,
-          "tpLabel": "TP1",
-          "journalId": "crypto-7969a0ac1b5a",
-          "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 2
         },
         {
           "liveId": "crypto-live-c20d1cb6ff28",
@@ -403,18 +432,18 @@
           "timeframe": "1D",
           "cardStatus": "Jauh",
           "reason": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah",
-          "price": 224,
+          "price": 235,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 8.6,
           "tpLabel": "TP1",
           "journalId": "crypto-b28026ada875",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
-          "liveId": "crypto-live-c1fbdce57839",
+          "liveId": "crypto-live-dc34d3796ccd",
           "engine": "crypto",
           "ticker": "LISTA",
           "symbol": "LISTAUSDT",
@@ -425,25 +454,25 @@
           "takeProfit": [
             0.0876
           ],
-          "stopLoss": 0.0734,
-          "riskReward": 1.96,
+          "stopLoss": 0.0723,
+          "riskReward": 1.59,
           "riskAmountUsd": 10,
-          "quantity": 2081,
+          "quantity": 1688,
           "timeframe": "4H",
           "cardStatus": "Jauh",
           "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 132,
+          "price": 115,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 6.1,
+          "slDistancePct": 7.6,
           "tpLabel": "TP1",
-          "journalId": null,
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "journalId": "crypto-36a9b3d7a8f6",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         },
         {
-          "liveId": "crypto-live-4fb835b1b062",
+          "liveId": "crypto-live-2f04541a331b",
           "engine": "crypto",
           "ticker": "SOXSB",
           "symbol": "SOXSBUSDT",
@@ -452,85 +481,27 @@
           "entryPrice": 53.68,
           "entryRange": null,
           "takeProfit": [
-            47.4
+            46.43
           ],
-          "stopLoss": 57.014,
-          "riskReward": 1.88,
+          "stopLoss": 57.026,
+          "riskReward": 2.17,
           "riskAmountUsd": 10,
-          "quantity": 3,
+          "quantity": 2.99,
           "timeframe": "4H",
           "cardStatus": "Jauh",
           "reason": "Sweep Monday High, lalu kembali masuk",
-          "price": 33450,
+          "price": 32570,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 6.2,
           "tpLabel": "TP1",
           "journalId": "crypto-407b511d4e87",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         },
         {
-          "liveId": "crypto-live-21329fcd2762",
-          "engine": "crypto",
-          "ticker": "TRUMP",
-          "symbol": "TRUMPUSDT",
-          "direction": "LONG",
-          "entryType": "limit",
-          "entryPrice": 0.721,
-          "entryRange": null,
-          "takeProfit": [
-            0.868
-          ],
-          "stopLoss": 0.697,
-          "riskReward": 6.12,
-          "riskAmountUsd": 10,
-          "quantity": 414,
-          "timeframe": "4H",
-          "cardStatus": "Menunggu retest",
-          "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 755,
-          "distToEntryPct": null,
-          "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 3.4,
-          "tpLabel": "TP1",
-          "journalId": "crypto-9058976434e6",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
-        },
-        {
-          "liveId": "crypto-live-868b94458355",
-          "engine": "crypto",
-          "ticker": "LTC",
-          "symbol": "LTCUSDT",
-          "direction": "LONG",
-          "entryType": "limit",
-          "entryPrice": 38.99,
-          "entryRange": null,
-          "takeProfit": [
-            45.68
-          ],
-          "stopLoss": 38.138,
-          "riskReward": 7.85,
-          "riskAmountUsd": 10,
-          "quantity": 11.7,
-          "timeframe": "4H",
-          "cardStatus": "Menunggu retest",
-          "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 41190,
-          "distToEntryPct": null,
-          "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 2.2,
-          "tpLabel": "TP2",
-          "journalId": "crypto-eda39b686d75",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
-        },
-        {
-          "liveId": "crypto-live-145f2a138d57",
+          "liveId": "crypto-live-52a9ac164b84",
           "engine": "crypto",
           "ticker": "SNDKB",
           "symbol": "SNDKBUSDT",
@@ -541,83 +512,83 @@
           "takeProfit": [
             80.34
           ],
-          "stopLoss": 99.384,
-          "riskReward": 2.82,
+          "stopLoss": 99.42,
+          "riskReward": 2.8,
           "riskAmountUsd": 10,
-          "quantity": 2.01,
+          "quantity": 1.99,
           "timeframe": "4H",
-          "cardStatus": "Jauh",
+          "cardStatus": "Menunggu retest",
           "reason": "Sweep Monday High, lalu kembali masuk",
-          "price": 88110,
+          "price": 91640,
           "distToEntryPct": null,
           "confirmation": "Retest tertahan di 4H",
           "slDistancePct": 5.3,
           "tpLabel": "TP2",
           "journalId": "crypto-1a4451d8c5e1",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         },
         {
-          "liveId": "crypto-live-54afaf6e1b08",
+          "liveId": "crypto-live-912282db1ffc",
           "engine": "crypto",
-          "ticker": "HYPE",
-          "symbol": "HYPEUSDT",
+          "ticker": "TRUMP",
+          "symbol": "TRUMPUSDT",
           "direction": "LONG",
           "entryType": "limit",
-          "entryPrice": 60.21,
+          "entryPrice": 0.721,
           "entryRange": null,
           "takeProfit": [
-            63.425
+            0.868
           ],
-          "stopLoss": 58.633,
-          "riskReward": 2.04,
+          "stopLoss": 0.698,
+          "riskReward": 6.39,
           "riskAmountUsd": 10,
-          "quantity": 6.34,
+          "quantity": 438,
+          "timeframe": "4H",
+          "cardStatus": "Menunggu retest",
+          "reason": "Sweep Monday Low, lalu reclaim",
+          "price": 762,
+          "distToEntryPct": null,
+          "confirmation": "Di sisi benar level, belum retest",
+          "slDistancePct": 3.2,
+          "tpLabel": "TP1",
+          "journalId": "crypto-9058976434e6",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
+        },
+        {
+          "liveId": "crypto-live-0950e3b7abf6",
+          "engine": "crypto",
+          "ticker": "LTC",
+          "symbol": "LTCUSDT",
+          "direction": "LONG",
+          "entryType": "limit",
+          "entryPrice": 38.99,
+          "entryRange": null,
+          "takeProfit": [
+            45.68
+          ],
+          "stopLoss": 38.15,
+          "riskReward": 7.96,
+          "riskAmountUsd": 10,
+          "quantity": 11.9,
           "timeframe": "4H",
           "cardStatus": "Jauh",
           "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 65580,
+          "price": 41960,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 2.6,
-          "tpLabel": "TP1",
-          "journalId": "crypto-43a28ad5bc1c",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "slDistancePct": 2.2,
+          "tpLabel": "TP2",
+          "journalId": "crypto-eda39b686d75",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         },
         {
-          "liveId": "crypto-live-bb1f76a2332f",
-          "engine": "crypto",
-          "ticker": "AVAX",
-          "symbol": "AVAXUSDT",
-          "direction": "LONG",
-          "entryType": "limit",
-          "entryPrice": 5.474,
-          "entryRange": null,
-          "takeProfit": [
-            5.857
-          ],
-          "stopLoss": 5.373,
-          "riskReward": 3.79,
-          "riskAmountUsd": 10,
-          "quantity": 99.3,
-          "timeframe": "4H",
-          "cardStatus": "Jauh",
-          "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 6013,
-          "distToEntryPct": null,
-          "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 1.8,
-          "tpLabel": "TP1",
-          "journalId": "crypto-364eb9c24dd7",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
-        },
-        {
-          "liveId": "crypto-live-6a254d050459",
+          "liveId": "crypto-live-3a2810201f44",
           "engine": "crypto",
           "ticker": "ZEC",
           "symbol": "ZECUSDT",
@@ -628,51 +599,138 @@
           "takeProfit": [
             788.9
           ],
-          "stopLoss": 587.4,
-          "riskReward": 8.88,
+          "stopLoss": 587.3,
+          "riskReward": 8.83,
           "riskAmountUsd": 10,
-          "quantity": 0.49,
+          "quantity": 0.489,
           "timeframe": "4H",
           "cardStatus": "Jauh",
           "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 6698,
+          "price": 6638,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 3.4,
           "tpLabel": "TP1",
           "journalId": "crypto-15cfefc23207",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         },
         {
-          "liveId": "crypto-live-05186fde1c57",
+          "liveId": "crypto-live-661168fb6f9f",
+          "engine": "crypto",
+          "ticker": "HYPE",
+          "symbol": "HYPEUSDT",
+          "direction": "LONG",
+          "entryType": "limit",
+          "entryPrice": 60.21,
+          "entryRange": null,
+          "takeProfit": [
+            63.425
+          ],
+          "stopLoss": 58.651,
+          "riskReward": 2.06,
+          "riskAmountUsd": 10,
+          "quantity": 6.41,
+          "timeframe": "4H",
+          "cardStatus": "Jauh",
+          "reason": "Sweep Monday Low, lalu reclaim",
+          "price": 65800,
+          "distToEntryPct": null,
+          "confirmation": "Di sisi benar level, belum retest",
+          "slDistancePct": 2.6,
+          "tpLabel": "TP1",
+          "journalId": "crypto-43a28ad5bc1c",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
+        },
+        {
+          "liveId": "crypto-live-6f8bdea3b78c",
+          "engine": "crypto",
+          "ticker": "AVAX",
+          "symbol": "AVAXUSDT",
+          "direction": "LONG",
+          "entryType": "limit",
+          "entryPrice": 5.474,
+          "entryRange": null,
+          "takeProfit": [
+            5.857
+          ],
+          "stopLoss": 5.376,
+          "riskReward": 3.91,
+          "riskAmountUsd": 10,
+          "quantity": 102,
+          "timeframe": "4H",
+          "cardStatus": "Jauh",
+          "reason": "Sweep Monday Low, lalu reclaim",
+          "price": 6001,
+          "distToEntryPct": null,
+          "confirmation": "Di sisi benar level, belum retest",
+          "slDistancePct": 1.8,
+          "tpLabel": "TP1",
+          "journalId": "crypto-364eb9c24dd7",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
+        },
+        {
+          "liveId": "crypto-live-3f1c419b97b6",
           "engine": "crypto",
           "ticker": "NVDAB",
           "symbol": "NVDABUSDT",
           "direction": "LONG",
           "entryType": "limit",
-          "entryPrice": 121.7,
+          "entryPrice": 123.3,
           "entryRange": null,
           "takeProfit": [
-            182.5
+            139
           ],
-          "stopLoss": 114.4,
-          "riskReward": 8.33,
+          "stopLoss": 116.3,
+          "riskReward": 2.24,
           "riskAmountUsd": 10,
-          "quantity": 1.37,
-          "timeframe": "1D",
+          "quantity": 1.43,
+          "timeframe": "4H",
           "cardStatus": "Jauh",
-          "reason": "Three Tap: 2 sentuhan, lalu sweep dan reclaim",
-          "price": 1382,
+          "reason": "Sweep Monday Low, lalu reclaim",
+          "price": 1410,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 6,
+          "slDistancePct": 5.7,
           "tpLabel": "TP1",
-          "journalId": "crypto-898a975b1920",
-          "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "journalId": "crypto-825e52ba95a1",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
+        },
+        {
+          "liveId": "crypto-live-38596276859c",
+          "engine": "crypto",
+          "ticker": "UNI",
+          "symbol": "UNIUSDT",
+          "direction": "LONG",
+          "entryType": "limit",
+          "entryPrice": 3.721,
+          "entryRange": null,
+          "takeProfit": [
+            4.199
+          ],
+          "stopLoss": 3.632,
+          "riskReward": 5.37,
+          "riskAmountUsd": 10,
+          "quantity": 112,
+          "timeframe": "4H",
+          "cardStatus": "Jauh",
+          "reason": "Sweep Monday Low, lalu reclaim",
+          "price": 4263,
+          "distToEntryPct": null,
+          "confirmation": "Di sisi benar level, belum retest",
+          "slDistancePct": 2.4,
+          "tpLabel": "TP1",
+          "journalId": "crypto-ee7e0a7e69ba",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
         },
         {
           "liveId": "crypto-live-8863ec3405de",
@@ -689,18 +747,47 @@
           "stopLoss": 0.0000127,
           "riskReward": 1.25,
           "riskAmountUsd": 10,
-          "quantity": 12571839,
+          "quantity": 12934220,
           "timeframe": "4H",
           "cardStatus": "Jauh",
           "reason": "Sweep Monday Low, lalu reclaim",
           "price": 155,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 5.9,
+          "slDistancePct": 5.7,
           "tpLabel": "TP1",
           "journalId": "crypto-03bfbdbd2a29",
           "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 2
+        },
+        {
+          "liveId": "crypto-live-a80857b8edf6",
+          "engine": "crypto",
+          "ticker": "PUMP",
+          "symbol": "PUMPUSDT",
+          "direction": "LONG",
+          "entryType": "limit",
+          "entryPrice": 0.00228,
+          "entryRange": null,
+          "takeProfit": [
+            0.00249
+          ],
+          "stopLoss": 0.00219,
+          "riskReward": 2.33,
+          "riskAmountUsd": 10,
+          "quantity": 122511,
+          "timeframe": "4H",
+          "cardStatus": "Jauh",
+          "reason": "Sweep Monday Low, lalu reclaim",
+          "price": 274,
+          "distToEntryPct": null,
+          "confirmation": "Di sisi benar level, belum retest",
+          "slDistancePct": 3.6,
+          "tpLabel": "TP1",
+          "journalId": "crypto-b0ebbb2c9934",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         },
         {
@@ -718,22 +805,22 @@
           "stopLoss": 0.0936,
           "riskReward": 5.68,
           "riskAmountUsd": 10,
-          "quantity": 2628,
+          "quantity": 2624,
           "timeframe": "4H",
           "cardStatus": "Jauh",
           "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 115,
+          "price": 118,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 3.9,
           "tpLabel": "TP2",
           "journalId": "crypto-10fbaf9f91ed",
           "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 2
         },
         {
-          "liveId": "crypto-live-54a28384cd25",
+          "liveId": "crypto-live-809a549ef0ab",
           "engine": "crypto",
           "ticker": "MMT",
           "symbol": "MMTUSDT",
@@ -744,25 +831,25 @@
           "takeProfit": [
             0.13
           ],
-          "stopLoss": 0.0998,
-          "riskReward": 4.81,
+          "stopLoss": 0.0968,
+          "riskReward": 3.05,
           "riskAmountUsd": 10,
-          "quantity": 2042,
+          "quantity": 1264,
           "timeframe": "4H",
           "cardStatus": "Jauh",
           "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 146,
+          "price": 158,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 4.7,
+          "slDistancePct": 7.6,
           "tpLabel": "TP1",
           "journalId": "crypto-4cc8882704b3",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         },
         {
-          "liveId": "crypto-live-d4bdb5f2da38",
+          "liveId": "crypto-live-e11bc5e9c074",
           "engine": "crypto",
           "ticker": "MSTRB",
           "symbol": "MSTRBUSDT",
@@ -773,50 +860,21 @@
           "takeProfit": [
             69.845
           ],
-          "stopLoss": 51.259,
+          "stopLoss": 51.245,
           "riskReward": 1.95,
           "riskAmountUsd": 10,
           "quantity": 1.59,
           "timeframe": "4H",
-          "cardStatus": "Aktif",
+          "cardStatus": "Menunggu retest",
           "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 57970,
+          "price": 59160,
           "distToEntryPct": null,
           "confirmation": "Retest tertahan di 4H",
-          "slDistancePct": 10.9,
+          "slDistancePct": 11,
           "tpLabel": "TP1",
           "journalId": "crypto-0f0187794fad",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
-        },
-        {
-          "liveId": "crypto-live-b04d0c23eb30",
-          "engine": "crypto",
-          "ticker": "XAUT",
-          "symbol": "XAUTUSDT",
-          "direction": "SHORT",
-          "entryType": "limit",
-          "entryPrice": 3683.4,
-          "entryRange": null,
-          "takeProfit": [
-            3570
-          ],
-          "stopLoss": 3720.3,
-          "riskReward": 3.07,
-          "riskAmountUsd": 10,
-          "quantity": 0.271,
-          "timeframe": "4H",
-          "cardStatus": "Aktif",
-          "reason": "Wolf bearish: breakout trendline gagal",
-          "price": 36379,
-          "distToEntryPct": null,
-          "confirmation": "Retest tertahan di 4H",
-          "slDistancePct": 1,
-          "tpLabel": "TP2",
-          "journalId": "crypto-97229e834a3b",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         },
         {
@@ -834,77 +892,19 @@
           "stopLoss": 2.103,
           "riskReward": 3.81,
           "riskAmountUsd": 10,
-          "quantity": 65.2,
+          "quantity": 65.3,
           "timeframe": "4H",
           "cardStatus": "Menunggu retest",
           "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 2332,
+          "price": 2335,
           "distToEntryPct": null,
           "confirmation": "Retest tertahan di 4H",
           "slDistancePct": 6.8,
           "tpLabel": "TP1",
           "journalId": "crypto-4522fd10fdbd",
           "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
-        },
-        {
-          "liveId": "crypto-live-babebccbd3f5",
-          "engine": "crypto",
-          "ticker": "CRCLB",
-          "symbol": "CRCLBUSDT",
-          "direction": "LONG",
-          "entryType": "limit",
-          "entryPrice": 42.58,
-          "entryRange": null,
-          "takeProfit": [
-            45.8
-          ],
-          "stopLoss": 38.974,
-          "riskReward": 0.89,
-          "riskAmountUsd": 10,
-          "quantity": 2.77,
-          "timeframe": "4H",
-          "cardStatus": "Jauh",
-          "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 45430,
-          "distToEntryPct": null,
-          "confirmation": "Retest tertahan di 4H",
-          "slDistancePct": 8.5,
-          "tpLabel": "TP1",
-          "journalId": "crypto-b9c69e17e3f4",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
-        },
-        {
-          "liveId": "crypto-live-06310946e2f0",
-          "engine": "crypto",
-          "ticker": "UNI",
-          "symbol": "UNIUSDT",
-          "direction": "LONG",
-          "entryType": "limit",
-          "entryPrice": 3.721,
-          "entryRange": null,
-          "takeProfit": [
-            4.199
-          ],
-          "stopLoss": 3.634,
-          "riskReward": 5.49,
-          "riskAmountUsd": 10,
-          "quantity": 114,
-          "timeframe": "4H",
-          "cardStatus": "Jauh",
-          "reason": "Sweep Monday Low, lalu reclaim",
-          "price": 4149,
-          "distToEntryPct": null,
-          "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 2.3,
-          "tpLabel": "TP1",
-          "journalId": "crypto-ee7e0a7e69ba",
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 2
         },
         {
           "liveId": "crypto-live-7d25661cfa36",
@@ -925,51 +925,51 @@
           "timeframe": "1D",
           "cardStatus": "Jauh",
           "reason": "Sweep di bawah range, lalu reclaim",
-          "price": 7805,
+          "price": 7694,
           "distToEntryPct": null,
           "confirmation": "Di sisi benar level, belum retest",
           "slDistancePct": 6.4,
           "tpLabel": "TP1",
           "journalId": "crypto-c16426457e1d",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
-          "liveId": "crypto-live-2ae0740fda48",
+          "liveId": "crypto-live-d3a6168f52cd",
           "engine": "crypto",
           "ticker": "EDEN",
           "symbol": "EDENUSDT",
           "direction": "LONG",
           "entryType": "limit",
-          "entryPrice": 0.0625,
+          "entryPrice": 0.0634,
           "entryRange": null,
           "takeProfit": [
             0.128
           ],
-          "stopLoss": 0.0556,
-          "riskReward": 9.49,
+          "stopLoss": 0.0562,
+          "riskReward": 8.97,
           "riskAmountUsd": 10,
-          "quantity": 1458,
+          "quantity": 1401,
           "timeframe": "4H",
           "cardStatus": "Jauh",
           "reason": "Wolf bullish: breakdown trendline gagal",
-          "price": 864,
+          "price": 794,
           "distToEntryPct": null,
           "confirmation": "Retest tertahan di 4H",
-          "slDistancePct": 11,
+          "slDistancePct": 11.3,
           "tpLabel": "TP1",
-          "journalId": null,
-          "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
+          "journalId": "crypto-f8da4961b644",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
           "seenCount": 1
         }
       ],
       "stale": false,
-      "lastAttemptUtc": "2026-12-18T16:50:59.360Z"
+      "lastAttemptUtc": "2026-12-18T21:04:13.382Z"
     },
     "tn": {
-      "scanUtc": "2026-12-18T16:50:59.360Z",
+      "scanUtc": "2026-12-18T21:04:13.382Z",
       "scanStatus": "OK",
       "rejected": 0,
       "errors": [],
@@ -1000,8 +1000,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-474eaf662ab9",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "tn-live-ec153ab3acd6",
@@ -1029,8 +1029,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-fc8142dfb1a7",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-4c6c15eceec0",
@@ -1058,8 +1058,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-727d5a41f0fe",
           "firstSeenUtc": "2026-12-16T03:41:51.183Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 11
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 12
         },
         {
           "liveId": "tn-live-803bfc4d932f",
@@ -1087,8 +1087,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-a08045f1b1d4",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "tn-live-f21377cd0fef",
@@ -1116,8 +1116,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-7019b6cd16e5",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-e236641d2110",
@@ -1145,8 +1145,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-fc7cdceecf2f",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-8808c9ec562c",
@@ -1174,8 +1174,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-66e32e141607",
           "firstSeenUtc": "2026-12-16T03:41:51.183Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 11
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 12
         },
         {
           "liveId": "tn-live-0c77c4a93a48",
@@ -1203,8 +1203,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-c62596cf0beb",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-769438b26e73",
@@ -1232,8 +1232,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-db00531bf4b9",
           "firstSeenUtc": "2026-12-11T09:41:04.690Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 18
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 19
         },
         {
           "liveId": "tn-live-9a4d8d32bea7",
@@ -1261,8 +1261,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-e4a4e9773e3e",
           "firstSeenUtc": "2026-12-17T16:07:47.948Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 6
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 7
         },
         {
           "liveId": "tn-live-32a829063790",
@@ -1290,8 +1290,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-1327c6a3d7c1",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "tn-live-c004b599bdb0",
@@ -1319,37 +1319,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-81873ac4d9c3",
           "firstSeenUtc": "2026-12-13T07:30:26.094Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 15
-        },
-        {
-          "liveId": "tn-live-b218619852fa",
-          "engine": "tn",
-          "ticker": "FIL",
-          "symbol": "FILUSDT",
-          "direction": "LONG",
-          "entryType": "limit",
-          "entryPrice": 0.376,
-          "entryRange": null,
-          "takeProfit": [
-            0.398
-          ],
-          "stopLoss": 0.364,
-          "riskReward": 1.83,
-          "riskAmountUsd": 10,
-          "quantity": 887,
-          "timeframe": "1D",
-          "cardStatus": "JAUH",
-          "reason": "Tren W turun · D turun · Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah · sweep Monday Low lalu reclaim · RSI divergence",
-          "price": 0.432,
-          "distToEntryPct": 13,
-          "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 3,
-          "tpLabel": "TP 2R",
-          "journalId": "tn-bd78e6847de0",
-          "firstSeenUtc": "2026-12-17T20:39:13.680Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 5
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 16
         },
         {
           "liveId": "tn-live-b0b799e11088",
@@ -1377,8 +1348,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-b7292a4e9270",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "tn-live-af550e241fda",
@@ -1406,8 +1377,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-aeee7161629b",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-2d0d1a73fdf8",
@@ -1430,13 +1401,13 @@
           "reason": "Tren W n/a · D turun · sweep Monday Low lalu reclaim · Wolf bullish: breakdown trendline gagal",
           "price": 3676.8,
           "distToEntryPct": 1,
-          "confirmation": "Tunggu close 4H di atas level",
+          "confirmation": "Retest tertahan di 4H",
           "slDistancePct": 3,
           "tpLabel": "TP 2R",
           "journalId": "tn-0b2007a610ea",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "tn-live-34a10a0d0c65",
@@ -1464,8 +1435,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-77926ed2ab32",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-aaccfb4bf682",
@@ -1493,8 +1464,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-9c5442cf5ccd",
           "firstSeenUtc": "2026-12-16T03:41:51.183Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 11
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 12
         },
         {
           "liveId": "tn-live-50cd6981670e",
@@ -1522,8 +1493,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-79e5b355f5fe",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-e6f7a7342121",
@@ -1551,8 +1522,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-2d6419e0cfc0",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "tn-live-d4a273ca5a5f",
@@ -1580,8 +1551,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-6c3e10391091",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "tn-live-0fb86e89bf9d",
@@ -1609,8 +1580,37 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-a999d0a88d11",
           "firstSeenUtc": "2026-12-15T08:03:13.019Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 12
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 13
+        },
+        {
+          "liveId": "tn-live-2c8c0cb5ac58",
+          "engine": "tn",
+          "ticker": "PUMP",
+          "symbol": "PUMPUSDT",
+          "direction": "LONG",
+          "entryType": "limit",
+          "entryPrice": 0.00228,
+          "entryRange": null,
+          "takeProfit": [
+            0.00242
+          ],
+          "stopLoss": 0.0022,
+          "riskReward": 1.75,
+          "riskAmountUsd": 10,
+          "quantity": 140687,
+          "timeframe": "1D",
+          "cardStatus": "JAUH",
+          "reason": "Tren W turun · D turun · sweep Monday Low lalu reclaim · RSI divergence",
+          "price": 0.00253,
+          "distToEntryPct": 10,
+          "confirmation": "Di sisi benar level, belum retest",
+          "slDistancePct": 3.1,
+          "tpLabel": "TP 2R",
+          "journalId": "tn-342f4e674607",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
         },
         {
           "liveId": "tn-live-59073812f486",
@@ -1638,8 +1638,8 @@
           "tpLabel": "TP 2R",
           "journalId": null,
           "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 2
         },
         {
           "liveId": "tn-live-cdd067557cc5",
@@ -1662,13 +1662,13 @@
           "reason": "Tren W netral · D turun · breakdown ber-close, retest",
           "price": 657.3,
           "distToEntryPct": 0.8,
-          "confirmation": "Retest tertahan di 4H",
+          "confirmation": "Tunggu close 4H di bawah level",
           "slDistancePct": 12,
           "tpLabel": "TP 2R",
           "journalId": "tn-08eb7577d19e",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-d96a517363e7",
@@ -1696,8 +1696,8 @@
           "tpLabel": "TP 2R",
           "journalId": null,
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-98cf6f6153a5",
@@ -1725,8 +1725,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-36187cae3307",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "tn-live-a27fe414ab53",
@@ -1754,8 +1754,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-a672849466f8",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-9dc5e5539990",
@@ -1783,8 +1783,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-f6bebb8d6c67",
           "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 2
         },
         {
           "liveId": "tn-live-6e88c6ccebeb",
@@ -1812,8 +1812,8 @@
           "tpLabel": "TP 2R",
           "journalId": null,
           "firstSeenUtc": "2026-12-18T11:13:37.636Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 2
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 3
         },
         {
           "liveId": "tn-live-a2166ca1e8ec",
@@ -1841,8 +1841,8 @@
           "tpLabel": "TP 2R",
           "journalId": "tn-88223b4e8f72",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "tn-live-1dbe957bcdb3",
@@ -1870,15 +1870,15 @@
           "tpLabel": "TP 2R",
           "journalId": null,
           "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 2
         }
       ],
       "stale": false,
-      "lastAttemptUtc": "2026-12-18T16:50:59.360Z"
+      "lastAttemptUtc": "2026-12-18T21:04:13.382Z"
     },
     "tnv2": {
-      "scanUtc": "2026-12-18T16:50:59.360Z",
+      "scanUtc": "2026-12-18T21:04:13.382Z",
       "scanStatus": "OK",
       "rejected": 30,
       "errors": [],
@@ -1909,15 +1909,15 @@
           "tpLabel": "TP 2R",
           "journalId": "tnv2-83a44a8e2cc4",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         }
       ],
       "stale": false,
-      "lastAttemptUtc": "2026-12-18T16:50:59.360Z"
+      "lastAttemptUtc": "2026-12-18T21:04:13.382Z"
     },
     "tnv2c2": {
-      "scanUtc": "2026-12-18T16:50:59.360Z",
+      "scanUtc": "2026-12-18T21:04:13.382Z",
       "scanStatus": "OK",
       "rejected": 0,
       "errors": [],
@@ -1948,15 +1948,15 @@
           "tpLabel": "TP 2R",
           "journalId": "tnv2c2-e5e7ddc1b40a",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         }
       ],
       "stale": false,
-      "lastAttemptUtc": "2026-12-18T16:50:59.360Z"
+      "lastAttemptUtc": "2026-12-18T21:04:13.382Z"
     },
     "dseek": {
-      "scanUtc": "2026-12-18T16:50:59.360Z",
+      "scanUtc": "2026-12-18T21:04:13.382Z",
       "scanStatus": "OK",
       "rejected": 0,
       "errors": [],
@@ -1982,20 +1982,20 @@
           "reason": "Tren W netral · D turun · breakdown ber-close, retest",
           "price": 657.3,
           "distToEntryPct": 0.8,
-          "confirmation": "Retest tertahan di 4H",
+          "confirmation": "Tunggu close 4H di bawah level",
           "slDistancePct": 12,
           "tpLabel": "TP 2R",
           "journalId": "dseek-d65a40fb3279",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         }
       ],
       "stale": false,
-      "lastAttemptUtc": "2026-12-18T16:50:59.360Z"
+      "lastAttemptUtc": "2026-12-18T21:04:13.382Z"
     },
     "grox": {
-      "scanUtc": "2026-12-18T16:50:59.360Z",
+      "scanUtc": "2026-12-18T21:04:13.382Z",
       "scanStatus": "OK",
       "rejected": 0,
       "errors": [],
@@ -2026,15 +2026,15 @@
           "tpLabel": "TP 2R",
           "journalId": null,
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         }
       ],
       "stale": false,
-      "lastAttemptUtc": "2026-12-18T16:50:59.360Z"
+      "lastAttemptUtc": "2026-12-18T21:04:13.382Z"
     },
     "chatgpt": {
-      "scanUtc": "2026-12-18T16:50:59.360Z",
+      "scanUtc": "2026-12-18T21:04:13.382Z",
       "scanStatus": "OK",
       "rejected": 0,
       "errors": [],
@@ -2065,8 +2065,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-4b6d5f4212e3",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "chatgpt-live-6d91646879b2",
@@ -2094,8 +2094,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-fb64f49d5cb7",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "chatgpt-live-ec999d50b48d",
@@ -2123,8 +2123,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-8471518f920d",
           "firstSeenUtc": "2026-12-16T03:41:51.183Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 11
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 12
         },
         {
           "liveId": "chatgpt-live-9d73553dc609",
@@ -2152,8 +2152,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-9beae3cd424e",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "chatgpt-live-ddefeb0725ca",
@@ -2181,8 +2181,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-b1dc1a35c156",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "chatgpt-live-6c75250ade6e",
@@ -2210,8 +2210,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-4488695396b1",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "chatgpt-live-f836897db311",
@@ -2239,8 +2239,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-c820846bf11a",
           "firstSeenUtc": "2026-12-16T03:41:51.183Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 11
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 12
         },
         {
           "liveId": "chatgpt-live-f2ea3da674e3",
@@ -2268,8 +2268,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-7c8c604c4566",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "chatgpt-live-e924a6eb6257",
@@ -2297,8 +2297,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-0c9b225f569d",
           "firstSeenUtc": "2026-12-16T03:41:51.183Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 11
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 12
         },
         {
           "liveId": "chatgpt-live-35bee0c6b4d2",
@@ -2326,8 +2326,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-6e11be6cf6b1",
           "firstSeenUtc": "2026-12-17T16:07:47.948Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 6
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 7
         },
         {
           "liveId": "chatgpt-live-402b92779f41",
@@ -2355,8 +2355,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-c554317cc5ea",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "chatgpt-live-2dfbd3e6bfa5",
@@ -2384,37 +2384,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-f739cdb853d8",
           "firstSeenUtc": "2026-12-16T03:41:51.183Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 11
-        },
-        {
-          "liveId": "chatgpt-live-82d857f3bef6",
-          "engine": "chatgpt",
-          "ticker": "FIL",
-          "symbol": "FILUSDT",
-          "direction": "LONG",
-          "entryType": "limit",
-          "entryPrice": 0.376,
-          "entryRange": null,
-          "takeProfit": [
-            0.398
-          ],
-          "stopLoss": 0.364,
-          "riskReward": 1.83,
-          "riskAmountUsd": 10,
-          "quantity": 887,
-          "timeframe": "1D",
-          "cardStatus": "JAUH",
-          "reason": "Skor konfirmasi 3 · Tren W turun · D turun · Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah · sweep Monday Low lalu reclaim · RSI divergence",
-          "price": 0.432,
-          "distToEntryPct": 13,
-          "confirmation": "Di sisi benar level, belum retest",
-          "slDistancePct": 3,
-          "tpLabel": "TP 2R",
-          "journalId": "chatgpt-37ccee8e9897",
-          "firstSeenUtc": "2026-12-17T20:39:13.680Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 5
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 12
         },
         {
           "liveId": "chatgpt-live-5a9a48dc5659",
@@ -2442,8 +2413,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-4e6ba340d83f",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "chatgpt-live-0f1e652e9117",
@@ -2471,8 +2442,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-7f67daf85de9",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "chatgpt-live-f7351a686694",
@@ -2495,13 +2466,13 @@
           "reason": "Skor konfirmasi 2 · Tren W n/a · D turun · sweep Monday Low lalu reclaim · Wolf bullish: breakdown trendline gagal",
           "price": 3676.8,
           "distToEntryPct": 1,
-          "confirmation": "Tunggu close 4H di atas level",
+          "confirmation": "Retest tertahan di 4H",
           "slDistancePct": 3,
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-32ee477f4262",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "chatgpt-live-1551cff38d01",
@@ -2529,8 +2500,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-ba180552f127",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "chatgpt-live-dbb3bb08c30f",
@@ -2558,8 +2529,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-b1048012accd",
           "firstSeenUtc": "2026-12-16T03:41:51.183Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 11
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 12
         },
         {
           "liveId": "chatgpt-live-4f9df5e6bb75",
@@ -2587,8 +2558,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-2f0d85a5e2b3",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "chatgpt-live-c16059d6ba86",
@@ -2616,8 +2587,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-308194ade241",
           "firstSeenUtc": "2026-12-17T02:53:57.511Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 8
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 9
         },
         {
           "liveId": "chatgpt-live-f264d05420ea",
@@ -2645,8 +2616,8 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-ac5b6a231cee",
           "firstSeenUtc": "2026-12-18T05:04:15.453Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 3
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 4
         },
         {
           "liveId": "chatgpt-live-c4dc5af6d21f",
@@ -2674,8 +2645,37 @@
           "tpLabel": "TP 2R",
           "journalId": "chatgpt-3671b8cb88ca",
           "firstSeenUtc": "2026-12-16T03:41:51.183Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 11
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 12
+        },
+        {
+          "liveId": "chatgpt-live-9dc089e1526c",
+          "engine": "chatgpt",
+          "ticker": "PUMP",
+          "symbol": "PUMPUSDT",
+          "direction": "LONG",
+          "entryType": "limit",
+          "entryPrice": 0.00228,
+          "entryRange": null,
+          "takeProfit": [
+            0.00242
+          ],
+          "stopLoss": 0.0022,
+          "riskReward": 1.75,
+          "riskAmountUsd": 10,
+          "quantity": 140687,
+          "timeframe": "1D",
+          "cardStatus": "JAUH",
+          "reason": "Skor konfirmasi 2 · Tren W turun · D turun · sweep Monday Low lalu reclaim · RSI divergence",
+          "price": 0.00253,
+          "distToEntryPct": 10,
+          "confirmation": "Di sisi benar level, belum retest",
+          "slDistancePct": 3.1,
+          "tpLabel": "TP 2R",
+          "journalId": "chatgpt-3417c14f81bc",
+          "firstSeenUtc": "2026-12-18T21:04:13.382Z",
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 1
         },
         {
           "liveId": "chatgpt-live-c570a0a868fb",
@@ -2703,12 +2703,12 @@
           "tpLabel": "TP 2R",
           "journalId": null,
           "firstSeenUtc": "2026-12-18T16:50:59.360Z",
-          "lastSeenUtc": "2026-12-18T16:50:59.360Z",
-          "seenCount": 1
+          "lastSeenUtc": "2026-12-18T21:04:13.382Z",
+          "seenCount": 2
         }
       ],
       "stale": false,
-      "lastAttemptUtc": "2026-12-18T16:50:59.360Z"
+      "lastAttemptUtc": "2026-12-18T21:04:13.382Z"
     }
   }
 }
