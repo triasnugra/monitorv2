@@ -1,0 +1,63 @@
+{
+  "status": "OK",
+  "diagnostics": {
+    "httpStatus": 200,
+    "jsErrors": [],
+    "failedRequests": [],
+    "errors": [],
+    "warnings": [],
+    "stable": true,
+    "durationMs": 5725,
+    "meta": {
+      "live": {
+        "cards": 2,
+        "passed": 2,
+        "rejected": 0,
+        "summary": "Selesai: 2 koin punya setup · 37 koin dipindai, 3 dilewati (riwayat kurang dari 120 hari)."
+      },
+      "summaryCount": null,
+      "totalCards": 2
+    },
+    "journal": {
+      "jsonRows": 0,
+      "domRows": 2,
+      "domOnly": 0,
+      "jsonOnly": 0,
+      "hasilOverridden": 0,
+      "jsonUrl": null,
+      "tableId": "jt",
+      "tableSeen": true,
+      "tables": 1
+    }
+  },
+  "items": [
+    {
+      "waktu": "2026-12-27 02:27 UTC",
+      "t": 1798338420000,
+      "aset": "XLM",
+      "arah": "SHORT",
+      "entry": 0.1159,
+      "sl": 0.1227105,
+      "tp": 0.102279,
+      "hasil": "menunggu",
+      "R": null,
+      "alasan": "sweep Monday High lalu reclaim, searah tren",
+      "h": null,
+      "_src": "dom"
+    },
+    {
+      "waktu": "2026-12-27 02:27 UTC",
+      "t": 1798338420000,
+      "aset": "SAHARA",
+      "arah": "SHORT",
+      "entry": 0.00439,
+      "sl": 0.005025,
+      "tp": 0.00312,
+      "hasil": "menunggu",
+      "R": null,
+      "alasan": "sweep Monday High lalu reclaim, searah tren",
+      "h": null,
+      "_src": "dom"
+    }
+  ]
+}
