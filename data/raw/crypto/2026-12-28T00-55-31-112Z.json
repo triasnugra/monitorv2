@@ -1,0 +1,548 @@
+{
+  "status": "OK",
+  "diagnostics": {
+    "httpStatus": 200,
+    "jsErrors": [],
+    "failedRequests": [],
+    "errors": [],
+    "warnings": [],
+    "stable": true,
+    "cardCount": 16,
+    "durationMs": 9508,
+    "meta": {
+      "summaryText": "Selesai: 16 koin punya setup, 40 koin dipantau.",
+      "summaryCount": 16,
+      "confirmedEmpty": false
+    }
+  },
+  "items": [
+    {
+      "ticker": "BIGTIME",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.00598"
+        },
+        {
+          "label": "SL 8.0%",
+          "value": "0.00646"
+        },
+        {
+          "label": "TP1",
+          "value": "0.00434"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "4.8R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah. Harga 0.00469, jarak ke entry 27.5%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 20883 BIGTIME, nilai posisi $125",
+      "rawText": "BIGTIMEShort4H, swingJauh Entry limit0.00598SL 8.0%0.00646TP10.00434Rasio ke target akhir4.8R Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah. Harga 0.00469, jarak ke entry 27.5%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 20883 BIGTIME, nilai posisi $125"
+    },
+    {
+      "ticker": "EUL",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.654"
+        },
+        {
+          "label": "SL 6.5%",
+          "value": "0.611"
+        },
+        {
+          "label": "TP1",
+          "value": "1.114"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "22.0R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.693, jarak ke entry 5.6%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 234 EUL, nilai posisi $153",
+      "rawText": "EULLong1D, swingMenunggu retest Entry limit0.654SL 6.5%0.611TP11.114Rasio ke target akhir22.0R Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah. Harga 0.693, jarak ke entry 5.6%.Konfirmasi: Di sisi benar level, belum retest Volume 24 jam rendah, risiko slipRisiko $10: qty 234 EUL, nilai posisi $153"
+    },
+    {
+      "ticker": "WLD",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.265"
+        },
+        {
+          "label": "SL 1.8%",
+          "value": "0.270"
+        },
+        {
+          "label": "TP1",
+          "value": "0.228"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "17.1R"
+        }
+      ],
+      "notes": [
+        "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah. Harga 0.245, jarak ke entry 7.8%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 2069 WLD, nilai posisi $548",
+      "rawText": "WLDShort4H, scalpingJauh Entry limit0.265SL 1.8%0.270TP10.228Rasio ke target akhir17.1R Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah. Harga 0.245, jarak ke entry 7.8%.Konfirmasi: Di sisi benar level, belum retest Volume 24 jam rendah, risiko slipRisiko $10: qty 2069 WLD, nilai posisi $548"
+    },
+    {
+      "ticker": "UNI",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, scalping",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "4.570"
+        },
+        {
+          "label": "SL 2.2%",
+          "value": "4.471"
+        },
+        {
+          "label": "TP1",
+          "value": "4.862"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "5.4R"
+        }
+      ],
+      "notes": [
+        "Breakout dengan acceptance, retest level. Harga 4.570, jarak ke entry 0.0%.",
+        "Konfirmasi: Tunggu close 4H di atas level"
+      ],
+      "size": "Risiko $10: qty 101 UNI, nilai posisi $464",
+      "rawText": "UNILong4H, scalpingMenunggu retest Entry limit4.570SL 2.2%4.471TP14.862Rasio ke target akhir5.4R Breakout dengan acceptance, retest level. Harga 4.570, jarak ke entry 0.0%.Konfirmasi: Tunggu close 4H di atas level Volume 24 jam rendah, risiko slipRisiko $10: qty 101 UNI, nilai posisi $464"
+    },
+    {
+      "ticker": "TRX",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, scalping",
+        "Aktif"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.287"
+        },
+        {
+          "label": "SL 1.0%",
+          "value": "0.290"
+        },
+        {
+          "label": "TP1",
+          "value": "0.275"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "8.4R"
+        }
+      ],
+      "notes": [
+        "Three Top: 2 sentuhan, lalu sweep dan reclaim. Harga 0.286, jarak ke entry 0.4%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 3481 TRX, nilai posisi $1000",
+      "rawText": "TRXShort4H, scalpingAktif Entry limit0.287SL 1.0%0.290TP10.275Rasio ke target akhir8.4R Three Top: 2 sentuhan, lalu sweep dan reclaim. Harga 0.286, jarak ke entry 0.4%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 3481 TRX, nilai posisi $1000"
+    },
+    {
+      "ticker": "HOME",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, swing",
+        "Aktif"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.00931"
+        },
+        {
+          "label": "SL 5.4%",
+          "value": "0.00982"
+        },
+        {
+          "label": "TP1",
+          "value": "0.00609"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "12.8R"
+        }
+      ],
+      "notes": [
+        "Three Top: 2 sentuhan, lalu sweep dan reclaim. Harga 0.00927, jarak ke entry 0.4%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 19796 HOME, nilai posisi $184",
+      "rawText": "HOMEShort4H, swingAktif Entry limit0.00931SL 5.4%0.00982TP10.00609Rasio ke target akhir12.8R Three Top: 2 sentuhan, lalu sweep dan reclaim. Harga 0.00927, jarak ke entry 0.4%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 19796 HOME, nilai posisi $184"
+    },
+    {
+      "ticker": "NEAR",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, scalping",
+        "Aktif"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "2.214"
+        },
+        {
+          "label": "SL 2.6%",
+          "value": "2.273"
+        },
+        {
+          "label": "TP2",
+          "value": "2.031"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "3.1R"
+        }
+      ],
+      "notes": [
+        "Wolf bearish: breakout trendline gagal. Harga 2.204, jarak ke entry 0.5%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 171 NEAR, nilai posisi $378",
+      "rawText": "NEARShort4H, scalpingAktif Entry limit2.214SL 2.6%2.273TP22.031Rasio ke target akhir3.1R Wolf bearish: breakout trendline gagal. Harga 2.204, jarak ke entry 0.5%.Konfirmasi: Retest tertahan di 4H Risiko $10: qty 171 NEAR, nilai posisi $378"
+    },
+    {
+      "ticker": "ZEC",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "1D, swing",
+        "Aktif"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "798.6"
+        },
+        {
+          "label": "SL 7.8%",
+          "value": "861.3"
+        },
+        {
+          "label": "TP2",
+          "value": "588.3"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "3.4R"
+        }
+      ],
+      "notes": [
+        "Wolf bearish: breakout trendline gagal. Harga 789.3, jarak ke entry 1.2%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 0.160 ZEC, nilai posisi $127",
+      "rawText": "ZECShort1D, swingAktif Entry limit798.6SL 7.8%861.3TP2588.3Rasio ke target akhir3.4R Wolf bearish: breakout trendline gagal. Harga 789.3, jarak ke entry 1.2%.Konfirmasi: Retest tertahan di 4H Risiko $10: qty 0.160 ZEC, nilai posisi $127"
+    },
+    {
+      "ticker": "PUMP",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "4H, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.00328"
+        },
+        {
+          "label": "SL 5.9%",
+          "value": "0.00308"
+        },
+        {
+          "label": "TP1",
+          "value": "0.00354"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "2.7R"
+        }
+      ],
+      "notes": [
+        "Breakout dengan acceptance, retest level. Harga 0.00333, jarak ke entry 1.7%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 51362 PUMP, nilai posisi $168",
+      "rawText": "PUMPLong4H, swingMenunggu retest Entry limit0.00328SL 5.9%0.00308TP10.00354Rasio ke target akhir2.7R Breakout dengan acceptance, retest level. Harga 0.00333, jarak ke entry 1.7%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 51362 PUMP, nilai posisi $168"
+    },
+    {
+      "ticker": "PIXEL",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.00277"
+        },
+        {
+          "label": "SL 12.8%",
+          "value": "0.00312"
+        },
+        {
+          "label": "TP1",
+          "value": "0.00243"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "1.9R"
+        }
+      ],
+      "notes": [
+        "Three Top: 2 sentuhan, lalu sweep dan reclaim. Harga 0.00257, jarak ke entry 7.8%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 28183 PIXEL, nilai posisi $78",
+      "rawText": "PIXELShort4H, swingJauh Entry limit0.00277SL 12.8%0.00312TP10.00243Rasio ke target akhir1.9R Three Top: 2 sentuhan, lalu sweep dan reclaim. Harga 0.00257, jarak ke entry 7.8%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 28183 PIXEL, nilai posisi $78"
+    },
+    {
+      "ticker": "THE",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, scalping",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.0280"
+        },
+        {
+          "label": "SL 3.1%",
+          "value": "0.0289"
+        },
+        {
+          "label": "TP1",
+          "value": "0.0232"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "11.1R"
+        }
+      ],
+      "notes": [
+        "Sweep di atas range, lalu kembali masuk. Harga 0.0234, jarak ke entry 19.7%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 11570 THE, nilai posisi $324",
+      "rawText": "THEShort4H, scalpingJauh Entry limit0.0280SL 3.1%0.0289TP10.0232Rasio ke target akhir11.1R Sweep di atas range, lalu kembali masuk. Harga 0.0234, jarak ke entry 19.7%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 11570 THE, nilai posisi $324"
+    },
+    {
+      "ticker": "LINK",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "1D, swing",
+        "Aktif"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "7.733"
+        },
+        {
+          "label": "SL 6.2%",
+          "value": "8.211"
+        },
+        {
+          "label": "TP2",
+          "value": "6.710"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "2.1R"
+        }
+      ],
+      "notes": [
+        "Wolf bearish: breakout trendline gagal. Harga 7.685, jarak ke entry 0.6%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 20.9 LINK, nilai posisi $162",
+      "rawText": "LINKShort1D, swingAktif Entry limit7.733SL 6.2%8.211TP26.710Rasio ke target akhir2.1R Wolf bearish: breakout trendline gagal. Harga 7.685, jarak ke entry 0.6%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 20.9 LINK, nilai posisi $162"
+    },
+    {
+      "ticker": "BEL",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.0882"
+        },
+        {
+          "label": "SL 7.1%",
+          "value": "0.0944"
+        },
+        {
+          "label": "TP1",
+          "value": "0.0791"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "2.9R"
+        }
+      ],
+      "notes": [
+        "Sweep di atas range, lalu kembali masuk. Harga 0.0861, jarak ke entry 2.4%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 1602 BEL, nilai posisi $141",
+      "rawText": "BELShort4H, swingMenunggu retest Entry limit0.0882SL 7.1%0.0944TP10.0791Rasio ke target akhir2.9R Sweep di atas range, lalu kembali masuk. Harga 0.0861, jarak ke entry 2.4%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 1602 BEL, nilai posisi $141"
+    },
+    {
+      "ticker": "AT",
+      "direction": "Long",
+      "chips": [
+        "Long",
+        "1D, swing",
+        "Menunggu retest"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.0462"
+        },
+        {
+          "label": "SL 13.4%",
+          "value": "0.0400"
+        },
+        {
+          "label": "TP1",
+          "value": "0.104"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "19.9R"
+        }
+      ],
+      "notes": [
+        "Wolf bullish: breakdown trendline gagal. Harga 0.0479, jarak ke entry 3.6%.",
+        "Konfirmasi: Di sisi benar level, belum retest"
+      ],
+      "size": "Risiko $10: qty 1614 AT, nilai posisi $75",
+      "rawText": "ATLong1D, swingMenunggu retest Entry limit0.0462SL 13.4%0.0400TP10.104Rasio ke target akhir19.9R Wolf bullish: breakdown trendline gagal. Harga 0.0479, jarak ke entry 3.6%.Konfirmasi: Di sisi benar level, belum retest Volume 24 jam rendah, risiko slipRisiko $10: qty 1614 AT, nilai posisi $75"
+    },
+    {
+      "ticker": "SAHARA",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, swing",
+        "Jauh"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "0.00500"
+        },
+        {
+          "label": "SL 6.3%",
+          "value": "0.00531"
+        },
+        {
+          "label": "TP1",
+          "value": "0.00419"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "5.1R"
+        }
+      ],
+      "notes": [
+        "Sweep di atas range, lalu kembali masuk. Harga 0.00464, jarak ke entry 7.8%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 31760 SAHARA, nilai posisi $159",
+      "rawText": "SAHARAShort4H, swingJauh Entry limit0.00500SL 6.3%0.00531TP10.00419Rasio ke target akhir5.1R Sweep di atas range, lalu kembali masuk. Harga 0.00464, jarak ke entry 7.8%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 31760 SAHARA, nilai posisi $159"
+    },
+    {
+      "ticker": "HYPE",
+      "direction": "Short",
+      "chips": [
+        "Short",
+        "4H, scalping",
+        "Aktif"
+      ],
+      "rows": [
+        {
+          "label": "Entry limit",
+          "value": "70.342"
+        },
+        {
+          "label": "SL 1.2%",
+          "value": "71.160"
+        },
+        {
+          "label": "TP1",
+          "value": "64.105"
+        },
+        {
+          "label": "Rasio ke target akhir",
+          "value": "16.1R"
+        }
+      ],
+      "notes": [
+        "Wolf bearish: breakout trendline gagal. Harga 69.470, jarak ke entry 1.3%.",
+        "Konfirmasi: Retest tertahan di 4H"
+      ],
+      "size": "Risiko $10: qty 12.2 HYPE, nilai posisi $860",
+      "rawText": "HYPEShort4H, scalpingAktif Entry limit70.342SL 1.2%71.160TP164.105Rasio ke target akhir16.1R Wolf bearish: breakout trendline gagal. Harga 69.470, jarak ke entry 1.3%.Konfirmasi: Retest tertahan di 4H Volume 24 jam rendah, risiko slipRisiko $10: qty 12.2 HYPE, nilai posisi $860"
+    }
+  ]
+}
